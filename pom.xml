@@ -19,15 +19,15 @@
   </licenses>
 
   <scm>
-    <connection>scm:git:git://github.com/equipemistercontador/pluggy-java.git</connection>
-    <developerConnection>scm:git:ssh://github.com:equipemistercontador/pluggy-java.git</developerConnection>
-    <url>https://github.com/equipemistercontador/pluggy-java</url>
+    <connection>scm:git:git://github.com/ContaAzul/mrc-pluggy-java.git</connection>
+    <developerConnection>scm:git:ssh://github.com:ContaAzul/mrc-pluggy-java.git</developerConnection>
+    <url>https://github.com/ContaAzul/mrc-pluggy-java</url>
   </scm>
   <distributionManagement>
     <repository>
       <id>github</id>
       <name>GitHub Packages</name>
-      <url>https://maven.pkg.github.com/equipemistercontador/pluggy-java</url>
+      <url>https://maven.pkg.github.com/ContaAzul/mrc-pluggy-java</url>
     </repository>
   </distributionManagement>
   <modules>
