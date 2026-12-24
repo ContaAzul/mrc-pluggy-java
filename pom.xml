@@ -120,6 +120,23 @@
       <artifactId>maven-model</artifactId>
       <version>3.8.4</version>
     </dependency>
+    <!-- Security override: declared directly so the managed versions also reach consumers -->
+    <dependency>
+      <groupId>org.jetbrains.kotlin</groupId>
+      <artifactId>kotlin-stdlib</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>org.jetbrains.kotlin</groupId>
+      <artifactId>kotlin-stdlib-jdk7</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>org.jetbrains.kotlin</groupId>
+      <artifactId>kotlin-stdlib-jdk8</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>com.squareup.okio</groupId>
+      <artifactId>okio</artifactId>
+    </dependency>
     <!-- Security override: maven-model brings a vulnerable plexus-utils -->
     <dependency>
       <groupId>org.codehaus.plexus</groupId>
